@@ -28,3 +28,7 @@ dependencies {
     compile 'javax.mail:mail:1.4'
     compile 'org.twitter4j:twitter4j-core:4.0.3'
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
